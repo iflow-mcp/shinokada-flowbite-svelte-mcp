@@ -1,10 +1,13 @@
 {
-  "name": "flowbite-svelte-mcp",
+  "name": "@iflow-mcp/shinokada-flowbite-svelte-mcp",
   "version": "0.3.2",
   "description": "MCP server for Flowbite-Svelte documentation (LLM)",
   "type": "module",
   "engines": {
     "node": ">=20.0.0"
+  },
+  "bin": {
+    "iflow-mcp-shinokada-flowbite-svelte-mcp": "build/server.js"
   },
   "scripts": {
     "build": "tsc && tsx scripts/postbuild.ts",
